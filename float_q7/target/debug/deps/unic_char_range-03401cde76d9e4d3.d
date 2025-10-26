@@ -1,0 +1,17 @@
+/Users/toddpickell/code/learn_rust/rust_in_action/float_q7/target/debug/deps/unic_char_range-03401cde76d9e4d3.rmeta: /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/lib.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/pkg_info.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/range.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/macros.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/step.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter_fused.rs
+
+/Users/toddpickell/code/learn_rust/rust_in_action/float_q7/target/debug/deps/libunic_char_range-03401cde76d9e4d3.rlib: /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/lib.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/pkg_info.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/range.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/macros.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/step.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter_fused.rs
+
+/Users/toddpickell/code/learn_rust/rust_in_action/float_q7/target/debug/deps/unic_char_range-03401cde76d9e4d3.d: /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/lib.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/pkg_info.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/range.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/macros.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/step.rs /Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter_fused.rs
+
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/lib.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/pkg_info.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/range.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/macros.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/step.rs:
+/Users/toddpickell/.cargo/registry/src/github.com-1ecc6299db9ec823/unic-char-range-0.9.0/src/iter_fused.rs:
+
+# env-dep:CARGO_PKG_DESCRIPTION=UNIC — Unicode Character Tools — Character Range and Iteration
+# env-dep:CARGO_PKG_NAME=unic-char-range
+# env-dep:CARGO_PKG_VERSION=0.9.0

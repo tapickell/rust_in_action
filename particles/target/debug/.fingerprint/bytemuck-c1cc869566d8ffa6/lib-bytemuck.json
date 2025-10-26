@@ -1,0 +1,1 @@
+{"rustc":7780067038968745159,"features":"[]","target":17095924238635785037,"profile":8987646332441898785,"path":4170467677412974912,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/bytemuck-c1cc869566d8ffa6/dep-lib-bytemuck"}}],"rustflags":["-Cinstrument-coverage"],"metadata":5417891915809776353,"config":2202906307356721367,"compile_kind":0}

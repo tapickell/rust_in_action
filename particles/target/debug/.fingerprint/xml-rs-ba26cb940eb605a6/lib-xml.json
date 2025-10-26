@@ -1,0 +1,1 @@
+{"rustc":7780067038968745159,"features":"[]","target":7043975394375933345,"profile":8344124108420085910,"path":10246252493551906477,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/xml-rs-ba26cb940eb605a6/dep-lib-xml"}}],"rustflags":["-Cinstrument-coverage"],"metadata":10673766203625363549,"config":2202906307356721367,"compile_kind":0}
